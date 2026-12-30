@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Padaria & Confeitaria Village: pães fresquinhos, bolos, sobremesas e salgados. Faça seu pedido pelo WhatsApp.">
+  <title>Padaria & Confeitaria Village</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark village-nav sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-3" href="#inicio">
+        <img src="assets/logo-village.jpg" alt="Logo Village" class="brand-logo">
+        <span>Padaria &amp; Confeitaria<br><strong>Village</strong></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link active" href="#inicio">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="#cardapio">Cardápio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre Nós</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+          <li class="nav-item ms-lg-3">
+            <button class="btn btn-gold nav-order" id="openCartButton" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartPanel"><i class="bi bi-bag-check me-2"></i>Meu Carrinho <span class="cart-count" id="cartCount">0</span></button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div id="villageHeroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#villageHeroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Banner 1"></button>
+          <button type="button" data-bs-target="#villageHeroCarousel" data-bs-slide-to="1" aria-label="Banner 2"></button>
+          <button type="button" data-bs-target="#villageHeroCarousel" data-bs-slide-to="2" aria-label="Banner 3"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="assets/hero-paes.jpg" class="hero-slide-image" alt="Pães fresquinhos da Village">
+            <div class="hero-slide-overlay"></div>
+            <div class="container hero-content"><div class="hero-copy">
+              <span class="eyebrow"><i class="bi bi-stars"></i> Tradição e sabor todos os dias</span>
+              <h1>Pães fresquinhos,<br>bolos especiais e<br><em>muito mais!</em></h1>
+              <p>Qualidade, sabor e tradição todos os dias<br class="d-none d-md-block"> na Padaria &amp; Confeitaria Village.</p>
+              <a class="btn btn-gold btn-lg" href="#cardapio"><i class="bi bi-basket2 me-2"></i>Conheça nosso cardápio <i class="bi bi-chevron-right ms-2"></i></a>
+            </div></div>
+          </div>
+          <div class="carousel-item">
+            <img src="assets/bolo-village.jpg" class="hero-slide-image" alt="Bolos especiais da Village">
+            <div class="hero-slide-overlay"></div>
+            <div class="container hero-content"><div class="hero-copy">
+              <span class="eyebrow"><i class="bi bi-heart"></i> Momentos que merecem sabor</span>
+              <h1>Bolos especiais<br>para celebrar<br><em>com carinho!</em></h1>
+              <p>Encomende bolos e sobremesas para suas ocasiões especiais.</p>
+              <a class="btn btn-gold btn-lg" href="#cardapio"><i class="bi bi-cake2 me-2"></i>Ver bolos e sobremesas</a>
+            </div></div>
+          </div>
+          <div class="carousel-item">
+            <img src="assets/mini-sanduiche.jpg" class="hero-slide-image" alt="Salgados e lanches da Village">
+            <div class="hero-slide-overlay"></div>
+            <div class="container hero-content"><div class="hero-copy">
+              <span class="eyebrow"><i class="bi bi-cup-hot"></i> Seu lanche fica melhor aqui</span>
+              <h1>Uma pausa<br>cheia de<br><em>sabor!</em></h1>
+              <p>Opções deliciosas para acompanhar seu café e deixar o dia melhor.</p>
+              <a class="btn btn-gold btn-lg" href="#cardapio"><i class="bi bi-egg-fried me-2"></i>Explorar cardápio</a>
+            </div></div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#villageHeroCarousel" data-bs-slide="prev" aria-label="Banner anterior"><span class="carousel-control-prev-icon"></span></button>
+        <button class="carousel-control-next" type="button" data-bs-target="#villageHeroCarousel" data-bs-slide="next" aria-label="Próximo banner"><span class="carousel-control-next-icon"></span></button>
+      </div>
+    </section>
+
+    <section class="benefits container" aria-label="Destaques">
+      <a href="#cardapio" class="benefit"><i class="bi bi-basket2"></i><span>Pães fresquinhos<br>todos os dias</span></a>
+      <a href="#cardapio" class="benefit"><i class="bi bi-cake2"></i><span>Bolos e<br>sobremesas</span></a>
+      <a href="#cardapio" class="benefit"><i class="bi bi-bell"></i><span>Salgados<br>variados</span></a>
+      <a href="#sobre" class="benefit"><i class="bi bi-cup-hot"></i><span>Ambiente<br>aconchegante</span></a>
+    </section>
+
+    <section class="menu-section section-space" id="cardapio">
+      <div class="container">
+        <div class="section-heading">
+          <div class="heading-flourish">❧</div>
+          <div><h2>Nosso Cardápio</h2><p>Uma variedade de delícias para você saborear.</p></div>
+          <div class="heading-flourish flip">❧</div>
+        </div>
+        <div class="category-filters" role="group" aria-label="Filtrar produtos">
+          <button class="filter-btn active" data-filter="todos"><i class="bi bi-grid-3x3-gap"></i> Todos</button>
+          <button class="filter-btn" data-filter="paes"><i class="bi bi-basket2"></i> Pães</button>
+          <button class="filter-btn" data-filter="bolos"><i class="bi bi-cake2"></i> Bolos</button>
+          <button class="filter-btn" data-filter="sobremesas"><i class="bi bi-cupcake"></i> Sobremesas</button>
+          <button class="filter-btn" data-filter="salgados"><i class="bi bi-egg-fried"></i> Salgados</button>
+          <button class="filter-btn" data-filter="bebidas"><i class="bi bi-cup-straw"></i> Bebidas</button>
+        </div>
+
+        <div class="row g-4 product-grid" id="productGrid">
+          <div class="col-12 col-sm-6 col-lg-3 product-column" data-category="paes">
+            <article class="product-card" data-product="pao-doce">
+              <div class="product-image-wrap"><img src="assets/pao-doce.jpg" alt="Pães doces fresquinhos"><button class="favorite-btn" aria-label="Favoritar"><i class="bi bi-heart"></i></button></div>
+              <div class="product-info"><h3>Pão Doce</h3><p>Macio e saboroso, perfeito para o seu café.</p><div class="product-bottom"><strong>R$ 2,50 <small>un.</small></strong><button class="btn btn-wine add-btn" data-product-id="pao-doce"><i class="bi bi-eye"></i> Ver detalhes</button></div></div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 product-column" data-category="bolos">
+            <article class="product-card" data-product="bolo-chocolate">
+              <div class="product-image-wrap"><img src="assets/bolo-chocolate.jpg" alt="Bolo de chocolate com morangos"><button class="favorite-btn" aria-label="Favoritar"><i class="bi bi-heart"></i></button></div>
+              <div class="product-info"><h3>Bolo de Chocolate</h3><p>Bolo fofinho com cobertura especial e morangos.</p><div class="product-bottom"><strong>R$ 12,00 <small>fatia</small></strong><button class="btn btn-wine add-btn" data-product-id="bolo-chocolate"><i class="bi bi-eye"></i> Ver detalhes</button></div></div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 product-column" data-category="sobremesas">
+            <article class="product-card" data-product="suspiro">
+              <div class="product-image-wrap"><img src="assets/suspiro.jpg" alt="Suspiros decorados"><button class="favorite-btn" aria-label="Favoritar"><i class="bi bi-heart"></i></button></div>
+              <div class="product-info"><h3>Suspiro</h3><p>Leve, crocante e irresistível.</p><div class="product-bottom"><strong>R$ 3,00 <small>un.</small></strong><button class="btn btn-wine add-btn" data-product-id="suspiro"><i class="bi bi-eye"></i> Ver detalhes</button></div></div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 product-column" data-category="salgados">
+            <article class="product-card" data-product="mini-sanduiche">
+              <div class="product-image-wrap"><img src="assets/mini-sanduiche.jpg" alt="Mini sanduíches"><button class="favorite-btn" aria-label="Favoritar"><i class="bi bi-heart"></i></button></div>
+              <div class="product-info"><h3>Mini Sanduíche</h3><p>Salgado na medida certa para qualquer ocasião.</p><div class="product-bottom"><strong>R$ 6,50 <small>un.</small></strong><button class="btn btn-wine add-btn" data-product-id="mini-sanduiche"><i class="bi bi-eye"></i> Ver detalhes</button></div></div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 product-column" data-category="paes">
+            <article class="product-card">
+              <div class="product-image-wrap"><img src="assets/hero-paes.jpg" alt="Pão de sal"><button class="favorite-btn" aria-label="Favoritar"><i class="bi bi-heart"></i></button></div>
+              <div class="product-info"><h3>Pão Francês</h3><p>Crocante por fora e macio por dentro.</p><div class="product-bottom"><strong>R$ 0,80 <small>un.</small></strong><button class="btn btn-wine add-btn" data-product-id="pao-frances"><i class="bi bi-eye"></i> Ver detalhes</button></div></div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 product-column" data-category="bolos">
+            <article class="product-card">
+              <div class="product-image-wrap"><img src="assets/bolo-village.jpg" alt="Bolo decorado da confeitaria"><button class="favorite-btn" aria-label="Favoritar"><i class="bi bi-heart"></i></button></div>
+              <div class="product-info"><h3>Bolo Decorado</h3><p>Feito para deixar sua comemoração especial.</p><div class="product-bottom"><strong>R$ 85,00 <small>kg</small></strong><button class="btn btn-wine add-btn" data-product-id="bolo-decorado"><i class="bi bi-eye"></i> Ver detalhes</button></div></div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 product-column" data-category="bebidas">
+            <article class="product-card">
+              <div class="product-image-wrap drink-image"><div class="drink-placeholder"><i class="bi bi-cup-straw"></i><span>Suco natural</span></div><button class="favorite-btn" aria-label="Favoritar"><i class="bi bi-heart"></i></button></div>
+              <div class="product-info"><h3>Suco Natural</h3><p>Uma opção refrescante para acompanhar.</p><div class="product-bottom"><strong>R$ 7,00 <small>copo</small></strong><button class="btn btn-wine add-btn" data-product-id="suco-natural"><i class="bi bi-eye"></i> Ver detalhes</button></div></div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 product-column" data-category="salgados">
+            <article class="product-card">
+              <div class="product-image-wrap"><img src="assets/mini-sanduiche.jpg" alt="Salgados variados"><button class="favorite-btn" aria-label="Favoritar"><i class="bi bi-heart"></i></button></div>
+              <div class="product-info"><h3>Salgado Especial</h3><p>Preparado com carinho para seu lanche.</p><div class="product-bottom"><strong>R$ 8,00 <small>un.</small></strong><button class="btn btn-wine add-btn" data-product-id="salgado-especial"><i class="bi bi-eye"></i> Ver detalhes</button></div></div>
+            </article>
+          </div>
+        </div>
+        <div class="text-center mt-4"><button class="btn btn-outline-wine" id="showAll">Ver todos os produtos <i class="bi bi-arrow-down ms-1"></i></button></div>
+      </div>
+    </section>
+
+    <section class="order-band">
+      <div class="container text-center">
+        <span class="order-rays">✦</span>
+        <button class="btn btn-whatsapp btn-lg" id="mainOrder" type="button"><i class="bi bi-bag-check"></i><span><strong>Revisar meu pedido</strong><small>Confira os itens antes de enviar pelo WhatsApp</small></span></button>
+        <span class="order-rays">✦</span>
+      </div>
+    </section>
+
+    <section class="about-section container section-space" id="sobre">
+      <div class="about-card row align-items-center g-4">
+        <div class="col-lg-4"><img src="assets/bolo-village.jpg" alt="Bolo especial da Village" class="about-image"></div>
+        <div class="col-lg-7"><span class="eyebrow text-wine">Nossa história</span><h2>Sobre a Village</h2><p>A Padaria &amp; Confeitaria Village é o lugar ideal para quem valoriza sabor, qualidade e um atendimento especial. Oferecemos pães fresquinhos, bolos, sobremesas e salgados preparados com todo o cuidado para você e sua família.</p><span class="gold-line"></span></div>
+        <div class="col-lg-1 d-none d-lg-block wheat-mark">❧</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="village-footer" id="contato">
+    <div class="container">
+      <div class="row gy-4 align-items-center">
+        <div class="col-lg-3 footer-brand"><img src="assets/logo-village.jpg" alt="Village"><div>Padaria &amp; Confeitaria<br><strong>Village</strong><div class="social-links"><a href="https://instagram.com/padariaconfeitaria_village/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="https://instagram.com/padariaconfeitaria_village/" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a></div></div></div>
+        <div class="col-6 col-lg-2 footer-detail"><i class="bi bi-geo-alt"></i><div><strong>Endereço</strong><span>Mansões Village – Qd 10 Lt 16</span></div></div>
+        <div class="col-6 col-lg-2 footer-detail"><i class="bi bi-whatsapp"></i><div><strong>Encomendas</strong><span>(61) 3613-0494</span></div></div>
+        <div class="col-6 col-lg-3 footer-detail"><i class="bi bi-clock"></i><div><strong>Horário de Funcionamento</strong><span>Todos os dias<br>Das 06h00 às 20h00</span></div></div>
+        <div class="col-6 col-lg-2"><a class="map-card" href="https://www.google.com/maps/search/?api=1&query=Mansoes+Village+Quadra+10+Lote+16" target="_blank" rel="noopener"><i class="bi bi-geo-alt-fill"></i><span>Ver no Google Maps</span></a></div>
+      </div>
+      <div class="copyright">© <span id="year"></span> Padaria &amp; Confeitaria Village. Todos os direitos reservados.</div>
+    </div>
+  </footer>
+
+  <!-- Modal de detalhes do produto -->
+  <div class="modal fade product-modal" id="productModal" tabindex="-1" aria-labelledby="productModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+      <div class="modal-content">
+        <button type="button" class="btn-close modal-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        <div class="row g-0">
+          <div class="col-md-5"><img id="modalProductImage" class="modal-product-image" src="" alt=""></div>
+          <div class="col-md-7"><div class="modal-product-content">
+            <span class="eyebrow text-wine">Detalhes do produto</span>
+            <h2 id="productModalTitle"></h2>
+            <p id="modalProductDescription" class="modal-description"></p>
+            <div class="modal-price" id="modalProductPrice"></div>
+            <div id="modalProductOptions" class="product-options"></div>
+            <div class="mb-3"><label for="productObservation" class="form-label">Observações do pedido</label><textarea class="form-control" id="productObservation" rows="3" placeholder="Ex.: sem açúcar, retirar algum ingrediente..."></textarea></div>
+            <div class="quantity-control mb-3"><span>Quantidade</span><div class="quantity-stepper"><button type="button" id="modalQtyMinus" aria-label="Diminuir quantidade">−</button><strong id="modalQty">1</strong><button type="button" id="modalQtyPlus" aria-label="Aumentar quantidade">+</button></div></div>
+            <button class="btn btn-wine w-100 py-3" id="confirmAddProduct"><i class="bi bi-bag-plus me-2"></i>Adicionar ao carrinho</button>
+          </div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Carrinho lateral -->
+  <div class="offcanvas offcanvas-end cart-panel" tabindex="-1" id="cartPanel" aria-labelledby="cartPanelLabel">
+    <div class="offcanvas-header">
+      <div><span class="eyebrow text-wine">Seu pedido</span><h2 class="offcanvas-title" id="cartPanelLabel">Meu Carrinho <span class="cart-count" id="cartPanelCount">0</span></h2></div>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Fechar"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="cartItems" class="cart-items flex-grow-1"></div>
+      <div class="cart-summary">
+        <div class="d-flex justify-content-between mb-3"><strong>Subtotal</strong><strong id="cartSubtotal">R$ 0,00</strong></div>
+        <button class="btn btn-whatsapp w-100 justify-content-center" id="checkoutButton"><i class="bi bi-whatsapp"></i><span><strong>Enviar pedido pelo WhatsApp</strong><small>Confirme seu pedido com a Village</small></span></button>
+        <button class="btn btn-link text-danger w-100 mt-2" id="clearCartButton">Limpar carrinho</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="cartToast" class="toast text-bg-dark border-0" role="status"><div class="d-flex"><div class="toast-body"><i class="bi bi-check-circle-fill text-warning me-2"></i><span id="toastMessage">Produto adicionado!</span></div><button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Fechar"></button></div></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
